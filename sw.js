@@ -1,4 +1,4 @@
-const CACHE = 'seffaf-kamuflaj-v1';
+const CACHE = 'seffaf-kamuflaj-v2';
 const FONTS = 'seffaf-kamuflaj-fonts';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => {
